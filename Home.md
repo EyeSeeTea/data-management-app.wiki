@@ -46,13 +46,29 @@ Selection of cross-sectorial DEs is independent.
 
 ## Selection Tests
 
-No dependencies:
+Global people:
 
 ```
 Livelihood -> P020100 (global/people/202) -> NONE
 ```
 
+Sub Benefit unpaired:
+
+```
+Agriculture B010201 (sub/benefit/102)
+  -> [global same series] B010200 (global/benefit/102)
+
 Paired and global-on-same-series dependencies (recursive):
+```
+
+Global benefit paired:
+
+```
+Agriculture B010300 (global/benefit/103/paired:P010400)
+  -> paired:P010400 (global/people/104)
+```
+
+Sub benefit paired:
 
 ```
 LiveLihood -> B020201 (sub/benefit/202/paired:P020301)

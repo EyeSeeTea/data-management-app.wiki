@@ -42,4 +42,14 @@ Example (v3):
 
 - Protection: B100500 -> global 1005 -> paired P100701 -> sub 1007 -> global 1007
 
-Selection of cross-sectorial DEs is indenpedent.
+Selection of cross-sectorial DEs is independent.
+
+## Selection Tests
+
+- Livelihood -> P020100 (global/people/202) -> NONE
+
+- LiveLihood -> B020201 (sub/benefit/202/paired:P020301)
+  -> [global same series] B020200 (global/benefit/202/paired:P020300) 
+     -> [paired] P020300 (global/people/203)
+  -> [paired] P020301 (sub/people/203) 
+     -> [global same series] P020300 (global/people/203)

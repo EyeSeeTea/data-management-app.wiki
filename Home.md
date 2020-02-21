@@ -77,3 +77,14 @@ LiveLihood -> B020201 (sub/benefit/202/paired:P020301)
   -> [paired] P020301 (sub/people/203) 
      -> [global same series] P020300 (global/people/203)
 ```
+
+Sub benefit paired cross-sectorial:
+
+```
+Food -> B050102 (sub/benefit/501:paired:P050200,P050202)
+  -> [global-same-series] B050100 (global/benefit/501:paired:P050200)
+  -> [paired] P050200 (global/benefit/501:paired:P050200)
+    -> P050200 (global/people/502)
+  -> [paired] P050202 (sub/people/502)
+    -> P050200 (global/people/502)
+```

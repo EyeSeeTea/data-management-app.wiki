@@ -17,8 +17,8 @@ Benefit -> [paired element] -> People
 
 In Indicators Selection table show:
 
-``
-- Benefit                                                 global | sub    benefit   counting1  externals1
+```
+  Benefit                                                 global | sub    benefit   counting1  externals1
   [if existining on the same sector] Paired People DE                     people    counting2  externals2
   [...] more paired people DE2 (example: cross-sectorial: B050102 - Paired: P050200, P050202)
 ```

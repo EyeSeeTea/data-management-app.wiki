@@ -73,11 +73,11 @@ Agriculture B010300 (global/benefit/103/paired:P010400)
 Sub benefit paired:
 
 ```
-LiveLihood -> B020201 (sub/benefit/202/paired:P020301)
-  -> [global same series] B020200 (global/benefit/202/paired:P020300) 
-     -> [paired] P020300 (global/people/203)
-  -> [paired] P020301 (sub/people/203) 
-     -> [global same series] P020300 (global/people/203)
+Agriculture -> B010301 (sub/benefit/103/paired:P010401)
+  -> [global-of-same-series] B010300 (global/benefit/103/paired:P010400) 
+     -> [paired] P010400 (global/people/104)
+  -> [paired] P010401 (sub/people/104) 
+     -> [global-of-same-series] P010400 (global/people/104)
 ```
 
 Sub benefit paired cross-sectorial:

@@ -4,47 +4,17 @@
 
 - Code
 
-- Type1: 
-  - global: 
-  - sub
-  - custom (it's like a sub, visible for all users, only selectable for admins)
+- Type1: global | sub | custom (like sub, visible for all users, only selectable for admins)
 
-- Type2:
-  - Benefit
-  - People
+- Type2: benefit | people. Benefit -> [paired element] -> People
 
-Benefit -> [paired element] -> People
-
-In Indicators Selection table show:
+Table rows:
 
 ```
   Benefit                                                 global | sub    benefit   counting1  externals1
-  [if existining on the same sector] Paired People DE                     people    counting2  externals2
+  [paired on the same sector] People DE                   people    counting2  externals2
   [...] more paired people DE2 (example: cross-sectorial: B050102 - Paired: P050200, P050202)
 ```
-
-- Series
-
-- Cross-sectorial DEs
-
-## Selection
-
-Recursive selection:
-
-- from a DE -> select Paired (recursive)
-- from selection of a sub -> select global in series
-
-Example (v2): B020201, sub 202 -> select also its paired (P020301).
-
-- P020301 -> sub 203 -> select its global 203
-- Select global 202 -> B020200 - Paired P020300
--> P020300 
-
-Example (v3): 
-
-- Protection: B100500 -> global 1005 -> paired P100701 -> sub 1007 -> global 1007
-
-Selection of cross-sectorial DEs is independent.
 
 ## Selection Tests
 
@@ -59,8 +29,6 @@ Sub Benefit unpaired:
 ```
 Agriculture B010201 (sub/benefit/102)
   -> [global same series] B010200 (global/benefit/102)
-
-Paired and global-on-same-series dependencies (recursive):
 ```
 
 Global benefit paired:
@@ -86,6 +54,8 @@ Sub benefit paired cross-sectorial:
 Agriculture -> P020105 (sub/people/101)
   -> [global-same-series] P010100 (global/benefit/101)
 ```
+
+Indicator with paired sub that has a global:
 
 ```
 Protection -> B100500 (global/benefit/1005)

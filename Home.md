@@ -8,9 +8,9 @@
 Table rows:
 
 ```
-  Benefit                                                 global | sub    benefit   counting1  externals1
+  Benefit                                 global | sub    benefit   counting1  externals1
   [paired on the same sector] People DE                   people    counting2  externals2
-  [...] more paired people DE2 (example: cross-sectorial: B050102 - Paired: P050200, P050202)
+  [...] more paired 
 ```
 
 ## Selection Tests

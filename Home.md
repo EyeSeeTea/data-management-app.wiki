@@ -2,10 +2,7 @@
 
 ## Metadata
 
-- Code
-
 - Type1: global | sub | custom (like sub, visible for all users, only selectable for admins)
-
 - Type2: benefit | people. Benefit -> [paired element] -> People
 
 Table rows:

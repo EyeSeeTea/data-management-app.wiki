@@ -86,3 +86,9 @@ Sub benefit paired cross-sectorial:
 Agriculture -> P020105 (sub/people/101)
   -> [global-same-series] P010100 (global/benefit/101)
 ```
+
+```
+Protection -> B100500 (global/benefit/1005)
+  -> [paired] P100701 (sub/people/1007)
+    -> [global-same-series] P100700 (global/people/1007)
+```

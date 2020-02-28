@@ -49,3 +49,22 @@ Protection -> B100500 (global/benefit/1005)
   -> [paired] P100701 (sub/people/1007)
     -> [global-same-series] P100700 (global/people/1007)
 ```
+
+```
+Protection -> B100500 (global/benefit/1005)
+  -> [paired] P100701 (sub/people/1007)
+    -> [global-same-series] P100700 (global/people/1007)
+```
+
+```
+Nutrition: B050102 (sub/benefit/501)
+   -> [paired] P050202
+     -> [global-same-series] P040100
+```
+
+```
+Food: B050102 (sub/benefit/501)
+   -> [paired] P050202
+     -> [global-same-series] B050100
+       -> [paired] P050200
+```

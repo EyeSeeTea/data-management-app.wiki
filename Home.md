@@ -6,6 +6,9 @@ This app allows you to track and report all stages of a project, from the creati
 
 Every time a project is created in the app, dashboards, custom reports and datasets are automatically generated, offering users an out-of-the-box solution.
 
+![Untitled-design](https://github.com/user-attachments/assets/8928ea56-be73-4231-9ad3-0e344bc1760e)
+
+
 Once the project is created and configured through a graphical wizard, program managers set the target values for the project’s goals, while the field team members record the data during the project execution.
 
 Once the project is completed, the field team can request a review directly from the Data Entry App, initiating the Data Approval process with the Project Admins who gets notified through email. They review the data using integrated Data Approval App. Then they provide feedback to the Field Team through the DHIS2 messaging system. Last, the Field Team receives feedback and can make
